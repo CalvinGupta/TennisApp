@@ -1,3 +1,32 @@
 body {
-    background-color: rgba(163, 228, 166, 0.9);
+    background-color: rgb(28,28,30);
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(52, 52, 56);
+    height: 70px;
+    color: white;
+}
+
+nav {
+    height: 100%;
+}
+
+nav button {
+    height: 60%;
+    margin-left: 0px;
+    background-color: rgb(52, 52, 56);
+    border: 1x solid;
+    border-color: rgb(49, 190, 65);;
+    color: rgb(175, 194, 177);
+    border-radius: 20px;
+    padding: 0px 20px;
+}
+
+nav button:hover {
+    color: white;
 }
